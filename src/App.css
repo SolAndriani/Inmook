@@ -1,0 +1,243 @@
+/* =========================
+   Global / Body / Contenedor
+   ========================= */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Roboto', sans-serif;
+  background: #f5f5f5;
+  color: #111827;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: left;
+}
+
+/* =========================
+   Inputs y botones
+   ========================= */
+input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  background: #f9fafb;
+  color: #111827;
+  box-sizing: border-box;
+  outline: none;
+}
+input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99,102,241,0.2);
+}
+
+button.primary {
+  background: #15803d;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+button.primary:hover {
+  background: #13612f;
+}
+
+button.secondary {
+  background: #b91c1c;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+button.secondary:hover {
+  background: #991617;
+}
+
+/* =========================
+   StatsCards
+   ========================= */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.stat-value {
+  display: block;
+  font-size: 22px;
+  margin-top: 6px;
+  color: #111827;
+}
+
+.stat-card.success .stat-value {
+  color: #15803d;
+}
+
+.stat-card.danger .stat-value {
+  color: #b91c1c;
+}
+
+/* =========================
+   Tenant Table
+   ========================= */
+.tenant-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.tenant-table th,
+.tenant-table td {
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.tenant-table th {
+  background: #f3f4f6;
+  font-weight: 600;
+  font-size: 14px;
+  color: #374151;
+}
+
+.tenant-table tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+.tenant-table tr:hover {
+  background: #e5e7eb;
+}
+
+/* =========================
+   Tenant Detail Overlay
+   ========================= */
+.tenant-detail-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.tenant-detail-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  width: 480px;
+  max-width: 90%;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tenant-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tenant-detail-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.tenant-detail-header span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.close-btn {
+  font-size: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.tenant-info div {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.paid strong {
+  color: #15803d;
+}
+
+.debt strong {
+  color: #b91c1c;
+}
+
+/* =========================
+   Tenant Actions
+   ========================= */
+.tenant-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* =========================
+   Gráficos
+   ========================= */
+canvas {
+  width: 100% !important;
+  height: 240px !important;
+  margin-top: 16px;
+}
+
+/* =========================
+   Alertas
+   ========================= */
+.alert-banner {
+  background: #fef3f2;
+  border-left: 4px solid #b91c1c;
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.alert-banner button {
+  background: transparent;
+  border: none;
+  color: #b91c1c;
+  cursor: pointer;
+  font-weight: 600;
+}
