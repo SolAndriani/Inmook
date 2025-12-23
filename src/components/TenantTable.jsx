@@ -37,12 +37,14 @@ function TenantTable({ tenants, month, onTogglePayment, onEditTenant, onDeleteTe
                   <button
                     className="info"
                     onClick={() => onTogglePayment(tenant.id)}
+                    style={{ flex: "1 1 45%", minWidth: "90px" }}
                   >
                     {status === "paid" ? "Desmarcar" : "Marcar pago"}
                   </button>
                   <button
                     className="options-btn"
                     onClick={() => setEditingTenant(tenant)}
+                    style={{ flex: "0 0 auto", minWidth: "40px" }}
                   >
                     ⋮
                   </button>
